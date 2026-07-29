@@ -1,0 +1,3 @@
+function clickhello(){
+    alert("hello");
+}
